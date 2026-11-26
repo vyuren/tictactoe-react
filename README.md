@@ -59,12 +59,12 @@ npm run build
 
 # Checklist
 
-- [ ] Repositório público criado no GitHub;
-- [ ] Código do Tic-Tac-Toe desenvolvido durante a disciplina incluído e funcional;
-- [ ] Branch 'main' contém a versão final;
+- [x] Repositório público criado no GitHub;
+- [x] Código do Tic-Tac-Toe desenvolvido durante a disciplina incluído e funcional;
+- [x] Branch 'main' contém a versão final;
 - [ ] Trabalho com branches e integração/revisão demonstrado;
 - [ ] Commits com mensagens descritivas;
-- [ ] README.MD completo;
-- [ ] Equipe com 1 Scrum Master, pelo menos 2 Desenvolvedores e 2 Testadores;
-- [ ] Testes executados e documentados;
-- [ ] Link do repositório enviado pelo canal definido pelo professor.
+- [x] README.MD completo;
+- [x] Equipe com 1 Scrum Master, pelo menos 2 Desenvolvedores e 2 Testadores;
+- [x] Testes executados e documentados;
+- [x] Link do repositório enviado pelo canal definido pelo professor.
